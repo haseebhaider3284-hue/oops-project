@@ -3,7 +3,6 @@
 #define HALL_H
 
 #include <iostream>
-#include <vector>
 #include <fstream>
 using namespace std;
 
@@ -13,8 +12,6 @@ private:
     int hallNumber;
     int rows;
     int columns;
-
-    vector<vector<char>> seatLayout;
 
 public:
     // Save hall information to file
